@@ -34,6 +34,12 @@ Multi-cloud red teamers can also work toward [M-CRTP3](https://pwnedlabs.io/boot
 - **[SkyFall](https://pwnedlabs.io/cyber-ranges)** enterprise cyber range collection
 - **[PromptStorm](https://pwnedlabs.io/cyber-ranges/promptstorm)** blue team cyber range
 
+## Products for AI security agents
+
+- **[PwnRange](https://pwnedlabs.io/pwnrange)** generates realistic cloud environments for evaluating and training AI security agents. API quickstart: [pwnrange-quickstart](https://github.com/pwnedlabs/pwnrange-quickstart)
+- **[PwnBench](https://pwnedlabs.io/pwnbench)** public benchmark of AI models as offensive security agents. Results and data: [pwnbench](https://github.com/pwnedlabs/pwnbench)
+- **[PwnDetect](https://pwnedlabs.io/pwndetect)** detections for offensive AI agents, delivered into the SIEM
+
 ## Open source
 
 We publish the tooling we build for our own labs and research.
